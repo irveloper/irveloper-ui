@@ -1,0 +1,55 @@
+# Source files
+src/
+tokens/
+.storybook/
+.github/
+
+# Tests
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+**/__tests__/
+coverage/
+
+# Stories
+*.stories.ts
+*.stories.tsx
+
+# Config files
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+vitest.config.ts
+tailwind.config.js
+postcss.config.js
+.eslintrc.json
+.prettierrc.json
+.prettierignore
+
+# Documentation (keep only essential)
+CONTRIBUTING.md
+ARCHITECTURE.md
+DESIGN_TOKENS.md
+SUMMARY.md
+QUICKSTART.md
+
+# Development
+.husky/
+node_modules/
+.env
+.env.local
+
+# Build artifacts (exclude from npm, include dist/)
+storybook-static/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

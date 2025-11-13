@@ -1,15 +1,16 @@
 {
   "name": "ground-transportation-ds",
   "version": "1.0.0",
+  "type": "module",
   "description": "World-class design system built with Feature-Sliced Design, SOLID principles, and best practices",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/index.mjs",
-      "require": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+      "require": "./dist/index.js"
     },
     "./styles": "./dist/styles.css"
   },
